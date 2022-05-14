@@ -1,0 +1,3 @@
+|Sr.No|Name|Address|Branch|Photo|Hobby|
+|-----|----|-------|------|-----|-----|
+|01|Tushar Tapase|kolhapur,Maharashtra.|Biomedical|      |Football|
