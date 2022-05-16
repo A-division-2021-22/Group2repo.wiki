@@ -1,5 +1,5 @@
 |Sr.No|Name|Address|Branch|Photo|Hobby|
 |-----|----|-------|------|-----|-----|
 |01|Tushar Tapase|kolhapur,Maharashtra.|Biomedical|      |Football|
-|02|pallavi gourayya|kumta|Electrical & Electronics|![pal1](https://user-images.githubusercontent.com/105357317/168519525-4d957e10-0fa4-44b7-91a4-e02af824b32e.jpeg)|playing guitar,drawing|
-|03|sneha biradar|athani|computer science| |reading novels|
+|02|pallavi gourayya|kumta|Electrical & Electronics||playing guitar,drawing|
+|03|sneha biradar|athani|computer science|![WhatsApp Image 2022-05-16 at 9 39 56 AM](https://user-images.githubusercontent.com/105357544/168519763-31cb74d2-bdb9-4b32-9ee1-3bfd59721cb6.jpeg)|reading novels|
