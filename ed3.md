@@ -10,3 +10,19 @@
 |06|for connection|connecting rod|extended arm|arm|connection arms|
 |07|to run the machine|actuator|motor|power supply|actuator|
 |08|sensors|weight sensor|buzzer|touch sensor|sound sensor|
+ 
+#assign weights to the objectives
+|objectives|weights|
+|----------|-------|
+|safety|6|
+|ease of use|6|
+|portability| |
+|use of standard parts|
+|cost|8|
+
+
+
+
+
+
+
