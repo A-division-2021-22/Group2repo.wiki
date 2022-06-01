@@ -31,7 +31,33 @@
   |score (+)| | | | | |
   |score(-)| | | | |
   |total| | | | |
-
+# subsystem list
+|SL.NO.| Subsystem|
+|------|-----------|
+|1| |
+|2| |
+|3| |
+# Interaction Details
+|Subsystem 1 |Subsystem 2 |Subsystem 3|Sybsystem 4|
+|------------|------------|-----------|-----------|
+|Energy| |
+|Data| |
+|Material| |
+|Subsystem 2 |Subsystem 2 |Subsystem 3 |Subsystem 3|
+|------------|------------|------------|-----------|
+|Energy| |
+|Data| |
+|Material|
+|Subsystem 3 |Subsystem 1 |subsystem 2 |Subsystem 4 |
+|------------|------------|------------|------------|
+|Energy| |
+|Data| |
+|Material| |
+|Subsystem 4|Subsystem 1 |Subsystem  2 |Susystem  3 |
+|-----------|------------|-------------|-------------|
+|Energy| |
+|Data| |
+|Material| |
 
 
 
