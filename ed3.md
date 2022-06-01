@@ -1,5 +1,7 @@
 # selection of means for each concepts
-|sl.no.|subfunctions|concept 1|concept2|concept 3|concept 4|
+
+|sl.no.|subfunctions|concept 1|concept2|concept 3|concept 4| 
+|------|------------|---------|--------|---------|---------|
 |01|stroage of fuel|pipe|tank|container|fuel controller|
 |02|dispensing of fuel|fuel pump|container|pipe|fuel pump|
 |03|opening and closing of fuel|spindle|piston|piston|piston| 
