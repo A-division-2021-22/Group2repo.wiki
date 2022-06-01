@@ -101,6 +101,10 @@ a governer which controlls the speed<it should be installed in bus ,it should be
 |8|process completion indicator|buzzer <img src="https://user-images.githubusercontent.com/105360314/171257368-6194a74b-13a1-452d-8d8e-408a81c1aafc.png" height=100 width=100>|sensor <img src="https://user-images.githubusercontent.com/105360314/171257730-dbb10c4c-0c50-4d51-961c-5bbf1876ac5e.png" height=100 width=100>|weight sensor <img src="https://user-images.githubusercontent.com/105360314/171353539-2dd93e31-aabc-4414-a614-2c0c72f7189c.png" height=100 width=100>|proximity sensor <img src="https://user-images.githubusercontent.com/105360314/171354004-a088aaad-01c7-45b7-85d9-ac00f7ee39cd.png" height=100 width=100>|
 |9|material|bottle <img src="https://user-images.githubusercontent.com/105360314/171350387-a82e00a5-dfd3-4215-9a8b-7141f1e071e6.png" height=100 width=100>|acrylic sheet <img src="https://user-images.githubusercontent.com/105360314/171350003-d6562209-6c49-4e6d-9513-fb20789cda1c.png" height=100 width=100>|spring <img src="https://user-images.githubusercontent.com/105360314/171350684-b1c4a5f9-635b-440a-8d3b-0803e83c7828.png" height=100 width=100>|plastic <img src="https://user-images.githubusercontent.com/105360314/171351245-0c1b5a2c-f8df-4a85-b5d9-20cf542fd7fe.png" height=100 width=100>|
 
+ # functional tree
+<img src="https://user-images.githubusercontent.com/105357317/171369466-0cf1eef5-f9e1-464b-8d14-c6c4adba507d.png" width=600>
+
+
 
 
 
