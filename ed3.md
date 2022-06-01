@@ -34,16 +34,16 @@
 # subsystem list
 |SL.NO.| Subsystem|
 |------|-----------|
-|1| |
-|2| |
-|3| |
+|1| |    moment of flywheels
+|2| |    moment of sleeve
+|3| |    opening of throttle valve
 # Interaction Details
 |Subsystem 1 |Subsystem 2 |Subsystem 3|Sybsystem 4|
 |------------|------------|-----------|-----------|
-|Energy| |
+|Energy| |   |
 |Data| |
 |Material| |
-|Subsystem 2 |Subsystem 2 |Subsystem 3 |Subsystem 3|
+|Subsystem 2 |Subsystem 1 |Subsystem 3 |Subsystem 4|
 |Energy| |
 |Data| |
 |Material|
