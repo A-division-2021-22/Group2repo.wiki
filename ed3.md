@@ -29,10 +29,10 @@
   |Installation|+|++|+|+|
   |Maintaince|0|-|0|-|
   |Space|+|0|+|-|
-  |cost|8|6 | 6| |datum|
-  |score (+)| | | | | |
-  |score(-)| | | | |
-  |total| | | | |
+  |cost|8|6|6| 5|7|7|6|datum|
+  |score (+)|40|33 |38 |7 | 
+  |score(-) |6| 13|0 |27
+  |total| |34 |20 |38 |-20|
 # subsystem list
 |SL.NO.| Subsystem|
 |------|-----------|
