@@ -113,8 +113,8 @@ a governer which controlls the speed<it should be installed in bus ,it should be
 ## concept 1
 <img src="https://user-images.githubusercontent.com/105357317/171373042-ce452606-473f-4497-92d1-8b6deb42a49d.jpeg" width=300>
 
-## concept 1
-<img src="
+## concept 2
+<img src="https://raw.githubusercontent.com/A-division-2021-22/Group2repo/59f91b4a2d8fe87a3a69e133029b40a12a1cf36d/dig%2021.jpeg" width=300>
 
 
 
