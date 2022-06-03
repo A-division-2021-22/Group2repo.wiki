@@ -106,6 +106,9 @@ a governer which controlls the speed<it should be installed in bus ,it should be
  # functional tree
 <img src="https://user-images.githubusercontent.com/105357317/171369466-0cf1eef5-f9e1-464b-8d14-c6c4adba507d.png" width=600>
 
+# Functional Clustaring
+<img src="https://raw.githubusercontent.com/A-division-2021-22/Group2repo/4a7b55d476aa34803d33385b56fa529ad52b554e/f%20tree.jpeg" width=600>
+
 # Concept Genration
 ## concept 1
 <img src="https://user-images.githubusercontent.com/105357317/171373042-ce452606-473f-4497-92d1-8b6deb42a49d.jpeg" width=300>
