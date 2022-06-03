@@ -43,8 +43,8 @@
 |Subsystem 1 |Subsystem 2 |Subsystem 3|subsystem 4|
 |------------|------------|-----------|-----------|
 |Energy|     |*|
-|Data| |                  |-|   
-|Material|                             |-|
+|Data| |     |-|              
+|Material|   |-|                          
 |Subsystem 2 |Subsystem 1 |Subsystem 3 |Subsystem 4|
 |Energy|     |*|
 |Data| |                   |-|    
