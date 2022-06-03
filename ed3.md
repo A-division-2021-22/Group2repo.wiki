@@ -2,11 +2,11 @@
 
 |sl.no.|subfunctions|concept 1|concept2|concept 3|concept 4| 
 |------|------------|---------|--------|---------|---------|
-|01|
-|02|
-|03|
-|04|lowering and highering of fuel|throttie valve|spindle|spindle|spindle||
-|05|for balancing|weight|governer ball|balls|flywheels|
+|01|stroge of fuel|pipe|tank|container|pipe|fuel|controller|
+|02|dispensing of fuel|fuel dump|container|pipe|fuei|pump|
+|03|opening and highering of fuel|throtti valve|spindle|spindle|
+|04|lowering and highering of fuel|throttie valvre|spindle|spindle|
+|05|for balancing|weight|govener ball|balls|flywheels|
 |06|for connection|connecting rod|extended arm|arm|connection arms|
 |07|to run the machine|actuator|motor|power supply|actuator|
 |08|sensors|weight sensor|buzzer|touch sensor|sound sensor|
