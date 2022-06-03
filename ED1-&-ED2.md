@@ -1,6 +1,6 @@
  # 1. problem defination
  
-# * need statement:college needs a governer machine
+# * need statement:A govener model to demonstraste for the student
 # *1.1question and answer
 |SI.No|Questions|Answer|Objective/Function/Constraint|
 |-----|---------|------|----------------------------|  
