@@ -23,10 +23,10 @@
 # |write pugh chart for 4 alternative designs shown in figures|
   |design objectives|weights|designs 1|designs 2|designs 3|designs 4|
   |-----------------|------|----------|---------|---------|---------|
-  |safety|6|6| -|+ |0|-|
-  |ease of use|6||+|- |++ |0 |
-  |Aesthics|5||+|+|+|datum|
-  |Installation|7|||+|++|+|+|
+  |safety|6||+|+|+|
+  |ease of use|+|-|++|0|
+  |Aesthics|5|+|+|+|datum|
+  |Installation|7|+|++|+|+|
   |Maintaince|7|0|-|0|-|
   |Space|6|+|0|+|-|
   |cost|8|6|6| 5|7|7|6|datum|
