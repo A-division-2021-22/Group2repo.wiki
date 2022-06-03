@@ -26,7 +26,7 @@
   |safety|6|-|+|0|-|
   |ease ofuse|6|+|-|++|0|
   |Aesthics|5|+|+|+|datum|
-  |Installation|7|++|+|+|+|
+  |Installation|7|+|++|+|+|
   |Maintaince|7|0|-|0|-|
   |Space|6|+|0|+|-|
   |cost|8|6|6| 5|7|7|6|datum|
