@@ -2,9 +2,9 @@
 
 |sl.no.|subfunctions|concept 1|concept2|concept 3|concept 4| 
 |------|------------|---------|--------|---------|---------|
-|01|stroage of fuel|pipe|tank|container|fuel controller|
-|02|dispensing of fuel|fuel pump|container|pipe|fuel pump|
-|03|opening and closing of fuel|spindle|piston|piston|piston| 
+|01|
+|02|
+|03|
 |04|lowering and highering of fuel|throttie valve|spindle|spindle|spindle||
 |05|for balancing|weight|governer ball|balls|flywheels|
 |06|for connection|connecting rod|extended arm|arm|connection arms|
