@@ -106,15 +106,20 @@ a governer which controlls the speed<it should be installed in bus ,it should be
  # functional tree
 <img src="https://user-images.githubusercontent.com/105357317/171369466-0cf1eef5-f9e1-464b-8d14-c6c4adba507d.png" width=600>
 
-# Functional Clustaring
-<img src="https://raw.githubusercontent.com/A-division-2021-22/Group2repo/4a7b55d476aa34803d33385b56fa529ad52b554e/f%20tree.jpeg" width=600>
-
 # Concept Genration
 ## concept 1
 <img src="https://user-images.githubusercontent.com/105357317/171373042-ce452606-473f-4497-92d1-8b6deb42a49d.jpeg" width=300>
 
 ## concept 2
 <img src="https://raw.githubusercontent.com/A-division-2021-22/Group2repo/59f91b4a2d8fe87a3a69e133029b40a12a1cf36d/dig%2021.jpeg" width=300>
+
+## concept 3
+<img src ="https://user-images.githubusercontent.com/105360314/172003686-8874dfb0-d6f8-4cd5-9e7c-f58e43c0c098.png" height=300>
+
+## concept 4
+<img src ="https://user-images.githubusercontent.com/105360314/172003753-8a1c0ed0-77a1-4f56-ada5-037c3262fa95.png" height=300>
+
+
 
 
 
