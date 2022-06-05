@@ -23,13 +23,13 @@
 # |write pugh chart for 4 alternative designs shown in figures|
   |design objectives|weights|designs 1|designs 2|designs 3|designs 4|
   |-----------------|------|----------|---------|---------|---------|
+  |aesthics|5|+|+|+|DATUM|
+  |feasiblity|8|++|+|+|DATUM|
+  |installation|7|+|++|+|DATUM|
   |safety|6|-|+|0|DATUM|
-  |ease ofuse|6|+|-|++|DATUM|
-  |Aesthics|5|+|+|+|DATUM|
-  |Installation|7|+|++|+|DATUM|
+  |ease to work|6|+|-|++|DATUM|
   |Maintaince|7|0|-|0|DATUM|
   |Space|6|+|0|+|DATUM|
-  |cost|8|6|6| 5|7|7|6|DATUM||
   |score (+)|40|33 |38 |0| 
   |score(-) |6| 13|0 |0|
   |total| |34 |20 |38 |0|
