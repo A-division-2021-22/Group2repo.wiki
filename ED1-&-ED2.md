@@ -1,6 +1,6 @@
  # 1. problem defination
  
-# * need statement:A govener model to demonstraste for the student
+# * need statement:college needs a governer machine
 # *1.1question and answer
 |SI.No|Questions|Answer|Objective/Function/Constraint|
 |-----|---------|------|----------------------------|  
@@ -46,7 +46,8 @@
 |07|movable one|
 |08|user friendly|
 |09|flywheels should be there|
- a governer should controll the speed it should be electrical of any colour which is cyclindrical one with movable one should be user friendly and flywheels should be present. 
+
+##  a governer should controll the speed it should be electrical of any colour which is cyclindrical one with movable one should be user friendly and flywheels should be present. 
 
 # 1.4: identify constraints
 ## step 1: prepare a list of design constraints
@@ -55,13 +56,12 @@
 |01|2kg|
 |02|1.4ft*1.4ft|
 |03|it should undre 3000|
-|04| it sholud be low maintainace cost|
+|04| it sholud be low maintanace cost|
 |05|machine should run continuosly at least 8 to 10 hours|
 |06|speed should be300rpm|
 |07| a light weight one|
 
-
-# problem definition version 1.2 :
+# problem definition version 1.2 :it is max of 2kg ,1.4ft*1.4ft, it is should be under 3000,of low maintance cost,and it should run continuosly at least 8 to 10 hours and it should be 300 rpm and a light weight one
 
 
 
@@ -109,16 +109,6 @@ a governer which controlls the speed<it should be installed in bus ,it should be
 # Concept Genration
 ## concept 1
 <img src="https://user-images.githubusercontent.com/105357317/171373042-ce452606-473f-4497-92d1-8b6deb42a49d.jpeg" width=300>
-
-## concept 2
-<img src="https://raw.githubusercontent.com/A-division-2021-22/Group2repo/59f91b4a2d8fe87a3a69e133029b40a12a1cf36d/dig%2021.jpeg" width=300>
-
-## concept 3
-<img src ="https://user-images.githubusercontent.com/105360314/172003686-8874dfb0-d6f8-4cd5-9e7c-f58e43c0c098.png" height=300>
-
-## concept 4
-<img src ="https://user-images.githubusercontent.com/105360314/172003753-8a1c0ed0-77a1-4f56-ada5-037c3262fa95.png" height=300>
-
 
 
 
