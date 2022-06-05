@@ -1,6 +1,6 @@
  # 1. problem defination
  
-# * need statement:college needs a governer machine
+# * need statement:mechcinal department of KLE TECH. college needs a governer model to demostrate for the 5th sem students.
 # *1.1question and answer
 |SI.No|Questions|Answer|Objective/Function/Constraint|
 |-----|---------|------|----------------------------|  
