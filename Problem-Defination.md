@@ -16,6 +16,31 @@
 |10.|what kind of shape you prepare?|a cyclindrical one|objective|
 |11.|any other features you want to install in it|it would be better if it has a buzzer to alert|function|
 |12.|how machine should be controlled automatic or semiautomatic|automatic|ojective|
+
+#  basic survey and requirements
+
+|SI.NO|OJECTIVES FROM SURVEYS|REQUIREMENTS|
+|-----|----------------------|------------|
+|01.|
+|02.|
+|03.|
+|04.|
+|05.|
+
+#  Identifying clients Objectives
+## step 1: prepare a list of design objectives
+|si.no| objectives|
+|-----|-----------|
+|01|a governer which controll's the speed|
+|02|it should be installed in bus|
+|03|electrical|
+|04|any colour|
+|05|a cylindrical one|
+|06|automatic one|
+|07|movable one|
+|08|user friendly|
+|09|flywheels should be there|
+
 |13.|what extra features you would you like to add to governer?|it should be like we can controll it throung app|function|
 |14.|do you want to the device to be permanent or movable|movable one|objective|
 |15.|what is the maximum speed which can be by this machine |300rpm|constraint|
