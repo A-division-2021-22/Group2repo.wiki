@@ -13,7 +13,7 @@
 |7.|how the machine should be|it should be low maintaince cost|objective|
 |8.|how many hours do machine should work|machine should run continuosly atleast 8-10 hours|objective|
 |9.|what should be the colour|any colour|objective|
-|10.|what kind of shape you prepare?|a cyclindrical one|objective|
+|10.|what kind of shape you prepare?|a cylindrical one|objective|
 |11.|any other features you want to install in it|it would be better if it has a buzzer to alert|function|
 |12.|how machine should be controlled automatic or semiautomatic|automatic|ojective|
 |13.|what extra features you would you like to add to governer?|it should be like we can controll it throung app|function|
@@ -47,7 +47,7 @@
 |08|user friendly|
 |09|flywheels should be there|
 
-##  a governer should controll the speed it should be electrical of any colour which is cyclindrical one with movable one should be user friendly and flywheels should be present. 
+##  a governer should controll the speed it should be electrical of any colour which is cylindrical one with movable one should be user friendly and flywheels should be present.  
 
 # 1.4: identify constraints
 ## step 1: prepare a list of design constraints
@@ -61,7 +61,7 @@
 |06|speed should be300rpm|
 |07| a light weight one|
 
-# problem definition version 1.2 :it is max of 2kg ,1.4ft*1.4ft, it is should be under 3000,of low maintance cost,and it should run continuosly at least 8 to 10 hours and it should be 300 rpm and a light weight one
+# problem definition version 1.2 :a governer should controll the speed it should be electrical of any colour which is cylindrical one with movable one should be user friendly and flywheels should be present.  it is max of 2kg ,1.4ft*1.4ft, it is should be under 3000,of low maintance cost,and it should run continuosly at least 8 to 10 hours and it should be 300 rpm and a light weight one
 
 
 
@@ -78,7 +78,7 @@ table 5:Indentified Function
 |4|by controlling the amount of fuel supply to engine|
 
 # problem definition version 1.3:
-a governer which controlls the speed<it should be installed in bus ,it should be tthe electrical one,of any colour ,a cyclindricalone,automatic it would be better if it is movable one/,user friendly flywheels should be there.
+a governer should controll the speed it should be electrical of any colour which is cylindrical in shape with and should be movable..and should be user friendly and flywheels should be present.  it is max of 2kg ,1.4ft*1.4ft, it is should be under 3000,of low maintance cost,and it should run continuosly  for atleast 8 to 10 hours and it should be 300 rpm and a light weight one a governer which controlls the speedit should be installed in bus ,it should be the electrical one, of any colour ,a cylindrical one,automatic it would be better if it is movable one,user friendly flywheels should be there.
 
 |TEAMS|FUNCTIONS FROM USER PERSPECTIVE|PERSPECTIVE|
 |-----|-------------------------------|-----------|
