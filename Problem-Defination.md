@@ -1,6 +1,7 @@
 ##  2. Problem Defination 
 
-#  Need Statement:
+#  Need Statement: mechcinal department of KLE TECH. college needs a governer model to demonstrate for the 5th sem students.
+
 ### Question And Answer
 |SI.No|Questions|Answer|Objective/Function/Constraint|
 |-----|---------|------|----------------------------|  
