@@ -16,8 +16,8 @@
 |----------|-------|
 |safety|6|
 |ease of use|6|
-|portability| |
-|use of standard parts|
+|portability|5 |
+|use of standard parts|7|
 |cost|8|
  
 # |write pugh chart for 4 alternative designs shown in figures|
