@@ -11,15 +11,14 @@
 |07|to run the machine|actuator|motor|power supply|actuator|
 |08|sensors|weight sensor|buzzer|touch sensor|sound sensor|
  
-#assign weights to the objectives
-|objectives|weights|
-|----------|-------|
-|safety|6|
+#assign weights to the 0bjective
+|objective|weights|
+|---------|-------|
+|saftey|6|
 |ease of use|6|
-|portability|5 |
-|use of standard parts|7|
+|protability|5|
+|use of standred part|7|
 |cost|8|
- 
 # |write pugh chart for 4 alternative designs shown in figures|
   |design objectives|weights|designs 1|designs 2|designs 3|designs 4|
   |-----------------|------|----------|---------|---------|---------|
