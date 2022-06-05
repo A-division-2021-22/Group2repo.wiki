@@ -1,4 +1,4 @@
-##  Problem Defination 
+##  2. Problem Defination 
 
 #  Need Statement:
 ### Question And Answer
@@ -17,7 +17,7 @@
 |11.|any other features you want to install in it|it would be better if it has a buzzer to alert|function|
 |12.|how machine should be controlled automatic or semiautomatic|automatic|ojective|
 
-#  basic survey and requirements
+# 2.2 basic survey and requirements
 
 |SI.NO|OJECTIVES FROM SURVEYS|REQUIREMENTS|
 |-----|----------------------|------------|
@@ -27,7 +27,7 @@
 |04.|
 |05.|
 
-#  Identifying clients Objectives
+#  2.3 Identifying clients Objectives
 ## step 1: prepare a list of design objectives
 |si.no| objectives|
 |-----|-----------|
@@ -41,10 +41,3 @@
 |08|user friendly|
 |09|flywheels should be there|
 
-|13.|what extra features you would you like to add to governer?|it should be like we can controll it throung app|function|
-|14.|do you want to the device to be permanent or movable|movable one|objective|
-|15.|what is the maximum speed which can be by this machine |300rpm|constraint|
-|16.|how it should be to handle?|it should be user friendly|objective|
-|17.|how it should help the users|by controlling the amount of fuel supply to engine|function|
-|18.|do you want flywheels to be installed in it|it will be better|objective|
-|19.|does the weight of the engine matter|yes we perfer a light weight one|constraint|
