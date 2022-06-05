@@ -82,13 +82,13 @@ a governer should controll the speed it should be electrical of any colour which
 
 |TEAMS|FUNCTIONS FROM USER PERSPECTIVE|PERSPECTIVE|
 |-----|-------------------------------|-----------|
-|1|controlls the speed of the vehicle |
-|2|controlling the amount of fuel supply to the engine|
-|3|process completion indicator|
-|4|storage of fuel|
-|5|dispersing of fuel|
-|6|lowering and highering of the fuel|
-|7|opening and closing of the lid|
+|1|controlls the speed of the vehicle |speed controller|
+|2|controlling the amount of fuel supply to the engine|fuel controller|
+|3|process completion indicator|should add sensors|
+|4|storage of fuel|fuel storer|
+|5|dispersing of fuel|passing of fuel|
+|6|lowering and highering of the fuel|sleeve should be added|
+|7|opening and closing of the lid|throttle valve|
 
 
 |serial No.|subfunctions|means 1|means 2|means 3|means 4|
