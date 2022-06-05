@@ -29,7 +29,7 @@
 
 #  2.3 Identifying clients Objectives
 ## step 1: prepare a list of design objectives
-Table 2: Objectives Identified
+### Table 2: Objectives Identified
 |si.no| objectives|
 |-----|-----------|
 |01|a governer which control the speed|
@@ -59,7 +59,7 @@ Table 2: Objectives Identified
 
 ## Step 1: prepare the list of design function 
 
-## table 4: Indentified Functions 
+### table 4: Indentified Functions 
 |sl.No|Function|
 |-----|--------|
 |1    |it whould be better if it has a buzzer to alert|
