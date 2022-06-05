@@ -23,16 +23,16 @@
 # |write pugh chart for 4 alternative designs shown in figures|
   |design objectives|weights|designs 1|designs 2|designs 3|designs 4|
   |-----------------|------|----------|---------|---------|---------|
-  |safety|6|-|+|0|-|
-  |ease ofuse|6|+|-|++|0|
-  |Aesthics|5|+|+|+|datum|
-  |Installation|7|+|++|+|+|
-  |Maintaince|7|0|-|0|-|
-  |Space|6|+|0|+|-|
-  |cost|8|6|6| 5|7|7|6|datum|
-  |score (+)|40|33 |38 |7 | 
-  |score(-) |6| 13|0 |27
-  |total| |34 |20 |38 |-20|
+  |safety|6|-|+|0|DATUM|
+  |ease ofuse|6|+|-|++|DATUM|
+  |Aesthics|5|+|+|+|DATUM|
+  |Installation|7|+|++|+|DATUM|
+  |Maintaince|7|0|-|0|DATUM|
+  |Space|6|+|0|+|DATUM|
+  |cost|8|6|6| 5|7|7|6|DATUM||
+  |score (+)|40|33 |38 |0| 
+  |score(-) |6| 13|0 |0|
+  |total| |34 |20 |38 |0|
 # subsystem list
 |SL.NO.| Subsystem|
 |------|-----------|
@@ -53,10 +53,7 @@
 |Energy|--------------------------------------------|
 |Data| *********************************************|
 |Material|------------------------------------------|
-|Subsystem 4|Subsystem 1 |Subsystem  2 |Susystem  3 |
-|Energy| |
-|Data| |
-|Material| |
+
 
 
 
