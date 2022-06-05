@@ -19,10 +19,10 @@
 |protability|5|
 |use of standred part|7|
 |cost|8|
-# |write pugh chart for 4 alternative designs shown in figures|
-  |design objectives|weights|designs 1|designs 2|designs 3|designs 4|
-  |-----------------|------|----------|---------|---------|---------|
-  |aesthics|5|+|+|+|DATUM|
+# |write pugh chart for 4 alternative design shown in figure|
+  |design objective|weight|design 1|design 2|design 3|design 4|
+  |----------------|---------------|--------|--------|--------|
+  |aestics|5||+|+|+|DATUM|
   |feasiblity|8|++|+|+|DATUM|
   |installation|7|+|++|+|DATUM|
   |safety|6|-|+|0|DATUM|
