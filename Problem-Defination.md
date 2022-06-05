@@ -29,6 +29,7 @@
 
 #  2.3 Identifying clients Objectives
 ## step 1: prepare a list of design objectives
+Table 2: Objectives Identified
 |si.no| objectives|
 |-----|-----------|
 |01|a governer which control the speed|
@@ -43,6 +44,7 @@
 
 # 2.4 identify constraints
 ## step 1: prepare a list of design constraints
+### Table 3: Identified constraints
 |si.no|constrains|
 |-----|----------|
 |01|2kg|
@@ -52,4 +54,19 @@
 |05|machine should run continuosly at least 8 to 10 hours|
 |06|speed should be 300rpm|
 |07| a light weight one|
+
+# Establish Function 
+
+## Step 1: prepare the list of design function 
+
+## table 4: Indentified Functions 
+|sl.No|Function|
+|-----|--------|
+|1    |it whould be better if it has a buzzer to alert|
+|2|alearting sound |
+|3|it should be easy to carry|
+|4|by controlling the amount of fuel supply to engine|
+
+# problem definition version 2.3:
+a governer should controll the speed it should be electrical of any colour which is cylindrical in shape with and should be movable..and should be user friendly and flywheels should be present.  it is max of 2kg ,1.4ft*1.4ft, it is should be under 3000,of low maintance cost,and it should run continuosly  for atleast 8 to 10 hours and it should be 300 rpm and a light weight one a governer which controlls the speedit should be installed in bus ,it should be the electrical one, of any colour ,a cylindrical one,automatic it would be better if it is movable one,user friendly flywheels should be there.
 
