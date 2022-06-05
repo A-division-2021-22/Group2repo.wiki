@@ -20,7 +20,6 @@
 |use of standred part|7|
 |cost|8|
 
-
 # |write pugh chart for 4 alternative design shown in figure|
   |design objective|weight|design 1|design 2|design 3|design 4|
   |----------------|---------------|--------|--------|--------|
