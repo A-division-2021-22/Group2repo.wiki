@@ -23,3 +23,17 @@
 |protability|5|
 |use of standred part|7|
 |cost|8|
+
+## Pugh Chart
+  |design 0bjective|weights|design 1|design 2|design 3|design 4|
+  |----------------|-------|--------|--------|--------|--------|
+  |aestics|5|+|+|+|DATUM|
+  |feasiblity|8|++|+|+|DATUM|
+  |installation|7|+|++|+|DATUM|
+  |safety|6|+|-|++|DATUM|
+  |ease to work|6|+|-|++|DATUM|
+  |Maintaince|7|0|-|0|DATUM|
+  |Space|6|+|0|+|DATUM|
+  |score (+)|40|33 |38 |0| 
+  |score(-) |6| 13|0 |0|
+  |total| |34 |20 |38 |0|
