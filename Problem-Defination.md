@@ -70,4 +70,3 @@
 
 # problem definition version 2.3:
 a governer should controll the speed it should be electrical of any colour which is cylindrical in shape with and should be movable..and should be user friendly and flywheels should be present.  it is max of 2kg ,1.4ft*1.4ft, it is should be under 3000,of low maintance cost,and it should run continuosly  for atleast 8 to 10 hours and it should be 300 rpm and a light weight one a governer which controlls the speedit should be installed in bus ,it should be the electrical one, of any colour ,a cylindrical one,automatic it would be better if it is movable one,user friendly flywheels should be there.
-
