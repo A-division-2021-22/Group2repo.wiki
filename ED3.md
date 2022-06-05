@@ -21,9 +21,9 @@
 |cost|8|
 
 # |write pugh chart for 4 alternative design shown in figure|
-  |design objective|weight|design 1|design 2|design 3|design 4|
-  |----------------|---------------|--------|--------|--------|
-  |aestics|5||+|+|+|DATUM|
+  |design 0bjective|weights|design 1|design 2|design 3|design 4|
+  |----------------|-------|--------|--------|--------|--------|
+  |aestics|5|+|+|+|DATUM|
   |feasiblity|8|++|+|+|DATUM|
   |installation|7|+|++|+|DATUM|
   |safety|6|-|+|0|DATUM|
