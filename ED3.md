@@ -36,9 +36,9 @@
 # subsystem list
 |SL.NO.| Subsystem|
 |------|-----------|
-|1| |    moment of flywheels
-|2| |    moment of sleeve
-|3| |    opening of throttle valve
+|1| |    moment of flywheels|
+|2| |    moment of sleeve|
+|3| |    opening of throttle valve|
 # Interaction Details
 |Subsystem 1 |Subsystem 2 |Subsystem 3|subsystem 4|
 |------------|------------|-----------|-----------|
