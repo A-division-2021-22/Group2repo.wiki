@@ -47,7 +47,7 @@
 |08|user friendly|
 |09|flywheels should be there|
 
-##  a governer should controll the speed it should be electrical of any colour which is cylindrical one with movable one should be user friendly and flywheels should be present.  
+  
 
 # 1.4: identify constraints
 ## step 1: prepare a list of design constraints
