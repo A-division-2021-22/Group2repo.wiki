@@ -26,7 +26,7 @@
   |aestics|5|+|+|+|DATUM|
   |feasiblity|8|++|+|+|DATUM|
   |installation|7|+|++|+|DATUM|
-  |safety|6|+|-|++|DATUM|
+  |safety|6|-|+|0|DATUM|
   |ease to work|6|+|-|++|DATUM|
   |Maintaince|7|0|-|0|DATUM|
   |Space|6|+|0|+|DATUM|
