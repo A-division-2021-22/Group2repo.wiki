@@ -31,7 +31,7 @@
   |Maintaince|7|0|-|0|DATUM|
   |Space|6|+|0|+|DATUM|
   |score (+)|40|33 |33 |0| 
-  |score(-) |6| 13|0 |0|
+  |score(-) |6| 13|13|0|
   |total| |34 |20 |38 |0|
 # subsystem list
 |SL.NO.| Subsystem|
