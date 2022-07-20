@@ -4,7 +4,7 @@ COMPONENT OF THE GOVENER:
 |3|Arms(4)
 |4|Top part (rectangle)
 |5|Below parts
-CALCULATION:
+|CALCULATION|:
 Volume of fly balls = pi*r^2
                     =pi*(25)^2
                     =1963.495cm^3
