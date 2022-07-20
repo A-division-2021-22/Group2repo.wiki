@@ -1,4 +1,5 @@
 ||COMPONENT OF THE GOVENER||:
+||----------|--|---|-------||
 |1|Spindle||
 |2|Flyballs(2)||
 |3|Arms(4)||
