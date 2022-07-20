@@ -1,13 +1,13 @@
-COMPONENT OF THE GOVENER:
-|1|Spindle
-|2|Flyballs(2)
-|3|Arms(4)
-|4|Top part (rectangle)
-|5|Below parts
-|CALCULATION|:
-Volume of fly balls = pi*r^2
+||COMPONENT OF THE GOVENER||:
+|1|Spindle||
+|2|Flyballs(2)||
+|3|Arms(4)||
+|4|Top part (rectangle)||
+|5|Below parts||
+||CALCULATION||:
+||Volume of fly balls|| = pi*r^2
                     =pi*(25)^2
-                    =1963.495cm^3
+                    =1963.495cm^3||
 Volume of spindle(big) = pi*r^2h
                   =d=14mm
                   =r=7mm
