@@ -19,17 +19,20 @@ How does Marcus determine how much of the user's information should be shared wi
 3.Mentions which solutions did you choose?Justify by relating it to NSPE canons/code of ethics.
 
 # Resolving the case study
-1.Ans:The dilemma in the case study is between leaking the information of the user so as make money or supporting public and  not leaking the information of the user
+1.Ans:
+The dilemma in the case study is between leaking the information of the user so as make money or supporting public and  not leaking the information of the user
 
-2.Ans:Solution  a)Not by leaking information of the user and helping users.
+2.Ans:
+Solution  a)Not by leaking information of the user and helping users.
 
-      Solution  b)By leaking the information of the user so that the marketing department can better target the consumers.
+Solution  b)By leaking the information of the user so that the marketing department can better target the consumers.
 
-      Solution  c)leaking only few information about the user so that even user should feel difficultly.And app should only have such option by which 
-                  user cant find in diffcult if it leaked also.
+ Solution  c)leaking only few information about the user so that even user should feel difficultly.And app should only have such option by which 
+             user cant find in diffcult if it leaked also.
 
-3.Solution c)As this solution is for the welfare of the public .
-   as suggested by fundamental cannon 1 and cannon 4.
+3.Ans:
+Solution c)As this solution is for the welfare of the public .
+           As suggested by fundamental cannon 1 and cannon 4.
 
 
 
