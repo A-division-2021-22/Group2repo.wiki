@@ -8,8 +8,8 @@ The marketing department requests Marcus supply them with customer -specific inf
 
 How does Marcus determine how much of the user's information should be shared with marketing?Is this an ethical use of information or a violation of user's privacy?
 
-ROLL NO.:127
-NAME:PALLAVI
+## ROLL NO.:127
+## NAME:PALLAVI
 
 # Resolving the case study
 1.What is the Ethical Dilemma in the Case study?
