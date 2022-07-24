@@ -24,25 +24,45 @@ DENSITY OF WOOD(D3)=1.5*10^-3
  
 CALCULATION:
 V OF TP=L*B*H
+
        =10*4*2
+
        =80CM^3
+
 V OF FB=PI*R^2
+
       =PI*2.5^2
+
       =19.63CM^3
+
 V OF A=L*B*H
+
      =9*1.5*0.2
+
      =2.7CM^3
+
 V OF S1=PI*R^2*H
+
        =PI*18*2^2
+
        =226.19CM^3
+
 V OF S2=PI*R^2*H
+
        =PI*1^2*20
+
        =62.83CM^3
+
 V OF BP=L*B*H
+
        =15*5*13
+
        =9.75CM^3
+
 V OF BCL=PI*R^2*H
+
         =PI*2^2*5
+
         =62.83CM^3
  
 
