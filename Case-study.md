@@ -21,7 +21,7 @@ How does Marcus determine how much of the user's information should be shared wi
 # Resolving the case study
 1.Ans:
 
-The dilemma in the case study is between leaking the information of the user so as make money or supporting public and  not leaking the information of the user
+The dilemma in the case study is between leaking the information of the user so as to  make money or supporting public and  not leaking the information of the user
 
 2.Ans:
 
