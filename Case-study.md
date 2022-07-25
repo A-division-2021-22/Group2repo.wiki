@@ -8,7 +8,7 @@ The marketing department requests Marcus supply them with customer -specific inf
 
 How does Marcus determine how much of the user's information should be shared with marketing?Is this an ethical use of information or a violation of user's privacy?
 
-## ROLL NO.:127
+## ROLL NO:127
 ## NAME:PALLAVI
 
 # Resolving the case study
@@ -36,6 +36,15 @@ Solution  b)By leaking the information of the user so that the marketing departm
 
 Solution c)As this solution is for the welfare of the public .
            As suggested by fundamental cannon 1 and cannon 4.
+
+
+## ROLL NO:134
+## NAME:TUSHAR
+
+# Resolving the case study
+1.Ans:
+
+
 
 
 
