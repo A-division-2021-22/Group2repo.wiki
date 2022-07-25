@@ -78,8 +78,31 @@ Solution b)Marcus should be shared users information in the app this thing viola
 I choose the solution 2 at this solution is for the hide the users information because this thing violation of the users privacy as suggest by fundamental cannons and cannon 4
 
 
+## ROLL NO:156
+## NAME:SNEHA
+
+# Resolving the case study
+1.Ans:
 
 
+The ethical dilemma .indentified was marcus computer must information for doctor appointment and prescription as the developers of app.as the app data suggest Marcus supply them with customer -specific information so they can target ads & suggestion to the users.
+
+
+2.Ans:
+
+
+Solution a)Marcus computer engineer information for the doctor's solution for the app.could be possible marcus and his company have access to this information
+
+Solution b)
+marcus computer need to work the marketing department with customer - specific information.which will inititare good with of the privacy with his app should protected , additionally which would be good maintaiance app and how does marcus determine how much of the user information shown be shared with marketins
+
+
+3.Ans:
+
+
+In case choose cannon 3&5 
+Engineers shall issue public statement only in an objective and truthful manner
+Engineers shall bulild their professional reputation on the merit their services and shall not complete with other.
 
 
 
