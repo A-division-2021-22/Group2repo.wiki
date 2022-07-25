@@ -43,7 +43,21 @@ Solution c)As this solution is for the welfare of the public .
 
 # Resolving the case study
 1.Ans:
+The ethical dilemma identified was to either protect the privacy of the user or give the information to the specific department to gain more profit.
 
+
+2.Ans: 
+
+Solution  a)Keeping the information private.
+
+Solution  b)Without sharing any information he does this work through others means. 
+
+Solution  c)Giving users ID to specific department.
+
+
+3.Ans:
+
+Solution  a)As this solution is for the welfare of the public. as suggested by cannon 1 & cannon 4.
 
 
 
