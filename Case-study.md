@@ -43,8 +43,8 @@ Solution c)As this solution is for the welfare of the public .
 
 # Resolving the case study
 1.Ans:
-The ethical dilemma identified was to either protect the privacy of the user or give the information to the specific department to gain more profit.
 
+The ethical dilemma identified was to either protect the privacy of the user or give the information to the specific department to gain more profit.
 
 2.Ans: 
 
@@ -54,10 +54,29 @@ Solution  b)Without sharing any information he does this work through others mea
 
 Solution  c)Giving users ID to specific department.
 
-
 3.Ans:
 
 Solution  a)As this solution is for the welfare of the public. as suggested by cannon 1 & cannon 4.
+
+
+## ROLL NO:102
+## NAME:VINAYAK
+
+# Resolving the case study
+1.Ans:
+
+The ethical dilemma identified was marcus created medical information app this as ethical use of information because users need to this type of app and it’s helps to what are the timing the doctors appointments and prescriptions this helps users  easy to meet the doctors and  
+Save the remaining time 
+
+2.Ans:
+
+Solution a)Marcus helps the users and mention the correct timing of doctors appointment because users easily know the what are the timing to meet the doctors this one of the solution.
+
+Solution b)Marcus should be shared users information in the app this thing violation of the users privacy and this information keep in secrets in the app. 
+
+3.Ans:
+I choose the solution 2 at this solution is for the hide the users information because this thing violation of the users privacy as suggest by fundamental cannons and cannon 4
+
 
 
 
