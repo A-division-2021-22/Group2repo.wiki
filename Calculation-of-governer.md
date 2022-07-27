@@ -23,43 +23,43 @@
 ## DENSITY OF WOOD(D3)=1.5*10^-3
  
 # CALCULATION:
-volume of top part = L*B*H
+volume of top part = L* B* H
 
        =10*4*2
 
        =80Cm^3
 
-Volume of fly balls = Pi*R^2
+Volume of fly balls = Pi* R^2
 
       =Pi*2.5^2
 
       =19.63Cm^3
 
-Volume of arms = L*B*H
+Volume of arms = L* B* H
 
      =9*1.5*0.2
 
      =2.7Cm^3
 
-Volume of sleeve 1 = Pi*R^2*H
+Volume of sleeve 1 = Pi* R^2* H
 
        =PI*18*2^2
 
        =226.19Cm^3
 
-Volume of sleeve 2 = Pi*R^2*H
+Volume of sleeve 2 = Pi* R^2* H
 
        =PI*1^2*20
 
        =62.83Cm^3
 
-Volume of base part = L*B*H
+Volume of base part = L* B* H
 
        =15*5*13
 
        =9.75Cm^3
 
-Volume of base part = Pi*R^2*H
+Volume of base part = Pi* R^2* H
 
         =Pi*2^2*5
 
