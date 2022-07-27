@@ -23,101 +23,101 @@
 ## DENSITY OF WOOD(D3)=1.5*10^-3
  
 # CALCULATION:
-V OF TP=L*B*H
+volume of top part = L*B*H
 
        =10*4*2
 
-       =80CM^3
+       =80Cm^3
 
-V OF FB=PI*R^2
+Volume of fly balls = Pi*R^2
 
-      =PI*2.5^2
+      =Pi*2.5^2
 
-      =19.63CM^3
+      =19.63Cm^3
 
-V OF A=L*B*H
+Volume of arms = L*B*H
 
      =9*1.5*0.2
 
-     =2.7CM^3
+     =2.7Cm^3
 
-V OF S1=PI*R^2*H
+Volume of sleeve 1 = Pi*R^2*H
 
        =PI*18*2^2
 
-       =226.19CM^3
+       =226.19Cm^3
 
-V OF S2=PI*R^2*H
+Volume of sleeve 2 = Pi*R^2*H
 
        =PI*1^2*20
 
-       =62.83CM^3
+       =62.83Cm^3
 
-V OF BP=L*B*H
+Volume of base part = L*B*H
 
        =15*5*13
 
-       =9.75CM^3
+       =9.75Cm^3
 
-V OF BCL=PI*R^2*H
+Volume of base part = Pi*R^2*H
 
-        =PI*2^2*5
+        =Pi*2^2*5
 
         =62.83CM^3
 
 ### MASS=DENSITY*VOLUME
 
-M(TP)=D1*V(TP)
+Mass(Top part)=Density of acrylic*Volume(Top part)
 
     =80*1.19*10^-3
 
     =95.2*10^-3
 
-M(FB)=D1*V(FB)
+Mass(Fly balls)=Density of acrylic*Volume(fly balls)
 
      =2.7*1.19*10^-3
 
      =3.21*10^-3
 
-M(A)=D1*V(A)
+Mass(Arms)=Density of acrylic*Volume(Arms)
 
     =19.63*1.19*10^-3
 
     =23.35*10^-3
 
-M(S1)=D3*V(S1)
+Mass(Sleeve1)=Density of wood*Volume(sleeve1)
 
       =226.19*2.7*10^-3
 
       =610.71*10^-3
 
-M(S2)=D1*V(S2)
+Mass(sleev2)=Density of acrylic*Volume(Sleeve2)
 
      =62.83*1.19*10^-3
 
      =74.76*10^-3
 
-M(BCL)=D1*V(BCL)
+Mass(Bell crank lever)=Density of acrylic*Volume(Bell crank lever)
 
       =62.83*1.19*10^-3
 
       =74.76*10^-3
 
-TL =2*M(TP)+4*M(A)+2*M(FB)+M(S1)+M(S2)+M(BP)+3*M(BCL)
+TL =2*Mass(Top part)+4*Mass(Arms)+2*Mass(Fly balls)+M(Sleeve1)+Mass(Sleeve2)+Mass(Base part)+3*Mass(Bell crank lever)
 
   =2*95.2*10^-3+4*3.21*10^-3+2*23.35*10^-3+610.71*10^-3+74.76*10^-3
 
   =0.1904+0.0128+0.0467+0.6107+0.0747
   =0.9353Kg
 
-F=L*COEFFICIENT OF FRICTION
+Force=Load*COEFFICIENT OF FRICTION
 
  =0.9353*0.5
 
  =0.46765Kg/cm^2
 
  
-TORQUE=F*RADIUS
+TORQUE=Force*Radius
 
       =0.46765*5
 
