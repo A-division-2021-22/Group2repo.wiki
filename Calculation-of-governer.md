@@ -120,7 +120,8 @@ Force=Load*COEFFICIENT OF FRICTION
 TORQUE=Force*Radius
 
       =0.46765*5
-
+consider a factor of safty 1.5
+      =2.338*1.5 
       =2.3382Kg/Cm^2
       =3.5073Kg/cm^2
       =60RPM
