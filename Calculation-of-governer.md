@@ -124,6 +124,7 @@ consider a factor of safty 1.5
       =2.338*1.5 
       =2.3382Kg/Cm^2
       =3.5073Kg/cm^2
+from the standered chart we have consider 3.5
       =60RPM
      
 
