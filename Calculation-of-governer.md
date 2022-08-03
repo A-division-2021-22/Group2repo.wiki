@@ -63,7 +63,7 @@ Volume of base part = Pi* R^2* H
 
         =Pi*2^2*5
 
-        =62.83CM^3
+        =62.83Cm^3
 
 ### MASS=DENSITY*VOLUME
 
