@@ -110,7 +110,7 @@ TL =2*Mass(Top part)+4*Mass(Arms)+2*Mass(Fly balls)+M(Sleeve1)+Mass(Sleeve2)+Mas
   =0.1904+0.0128+0.0467+0.6107+0.0747
   =0.9353Kg
 
-Force=Load*COEFFICIENT OF FRICTION
+Force=LOAD*COEFFICIENT OF FRICTION
 
  =0.9353*0.5
 
@@ -120,11 +120,11 @@ Force=Load*COEFFICIENT OF FRICTION
 TORQUE=Force*Radius
 
       =0.46765*5
-consider a factor of safty 1.5
+consider a factor of safety 1.5
       =2.338*1.5 
       =2.3382Kg/Cm^2
       =3.5073Kg/cm^2
-from the standered chart we have consider 3.5
+from the standard chart we have consider 3.5
       =60RPM
 # power calculation
 
