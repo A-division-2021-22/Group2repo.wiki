@@ -127,22 +127,37 @@ consider a factor of safty 1.5
 from the standered chart we have consider 3.5
       =60RPM
 # power calculation
+
 # 5V
+
 aurdino*1
+
 =200mA*1
+
 LED*1
+
 =20mA
+
 200+20
+
 =220mA
+
 factor of safety=1.5
+
                =220mA*1.5
+
                =330mA at 5v
+
                =1A @ 5V
 # 12V
-60rpm*1
-300mA*1=300mA
-300*1.5=450mA
+DC motor=60rpm*1
+
+        300mA*1=300mA
+
+        300*1.5=450mA
+
        =450mA at 12v
+
        =1A  at 12 v
 
      
