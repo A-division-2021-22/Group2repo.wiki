@@ -55,9 +55,9 @@ Volume of sleeve 2 = Pi* R^2* H
 
 Volume of base part = L* B* H
 
-       =15*5*13
+       =7.8*0.3*5
 
-       =9.75Cm^3
+       =11.7Cm^3
 
 Volume of base part = Pi* R^2* H
 
