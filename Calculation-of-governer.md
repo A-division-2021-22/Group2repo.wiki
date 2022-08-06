@@ -7,7 +7,7 @@
 
 4.SLEEVE 1(S1)
  
-5.SLEEVE 2(S2)
+5.Rods 2(S2)
 
 6.BASE PART(BP)
 
@@ -25,9 +25,9 @@
 # CALCULATION:
 volume of top part = L* B* H
 
-       =10*4*2
+       =7.8*0.3*5
 
-       =80Cm^3
+       =11.7
 
 Volume of fly balls = Pi* R^2
 
@@ -37,9 +37,9 @@ Volume of fly balls = Pi* R^2
 
 Volume of arms = L* B* H
 
-     =9*1.5*0.2
+     =8*0.3*1.9
 
-     =2.7Cm^3
+     =4.56Cm^3
 
 Volume of sleeve 1 = Pi* R^2* H
 
