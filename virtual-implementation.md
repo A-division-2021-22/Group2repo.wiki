@@ -30,4 +30,16 @@ RUNNING OF MOTOR
 
 <img src="https://user-images.githubusercontent.com/105357317/183592823-90ea6d60-a5f9-4e90-b051-13c2ed3857de.png"  height=400 width=400>
 
+ARMS FIXING
+
+<img src ="https://user-images.githubusercontent.com/105357317/183596488-56d64c0e-74d9-48d4-b3c6-acafa961edd8.png" height=400 width=300> 
+
+MOTOR FIXING
+
+<img src ="https://user-images.githubusercontent.com/105357317/183596668-339df504-101c-4bb5-ab6a-5ae032fe65c9.png"  height=400 width=500>
+
+USING GRINDING MACHINE
+<img src ="https://user-images.githubusercontent.com/105357317/183597974-0d8902fd-bd3b-4a15-a080-59471a9dd98d.png"  height=400 width=300>
+
+
 
