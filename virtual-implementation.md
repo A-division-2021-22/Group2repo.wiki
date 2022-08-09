@@ -1,0 +1,33 @@
+
+DISSCUSSION WITH MENTOR
+
+<img src = "https://user-images.githubusercontent.com/105357317/183585217-6558a534-2bb1-41a0-a394-3e486326fb54.png" height=400 width=400>
+
+
+ROTATION TEST
+
+<img src = "https://user-images.githubusercontent.com/105357317/183586120-708bfe2c-9d54-421b-8929-87b0e98c63e0.png" height=400 width=300>
+
+
+BASE PART MAKING
+
+<img src = " https://user-images.githubusercontent.com/105357317/183592169-88c60fc0-9759-404f-9880-8fce0d735cdf.png"  height=400 width=600>
+
+
+DRILLING
+
+<img src ="https://user-images.githubusercontent.com/105357317/183592380-1b51b23c-bf74-4f00-900e-3dd780514de0.png"  height=400 width=600>
+
+FIXING OF BOX
+
+<img src="https://user-images.githubusercontent.com/105357317/183592508-ace87bf2-750b-4c18-af71-7fad6b326df2.png"  height=400 width=600>
+
+CUTTING PIPE VIA SAW
+
+<img src="https://user-images.githubusercontent.com/105357317/183592668-38b30956-3650-4485-891e-f1153fd448e8.png"  height=400 width=400>
+
+RUNNING OF MOTOR
+
+<img src="https://user-images.githubusercontent.com/105357317/183592823-90ea6d60-a5f9-4e90-b051-13c2ed3857de.png"  height=400 width=400>
+
+
