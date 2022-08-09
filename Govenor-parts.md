@@ -10,7 +10,6 @@
 
 <img scr="https://user-images.githubusercontent.com/105357317/183245640-c993c4b9-1136-40aa-bf94-194c00b24d37.png" height=400 width=400>
 
-<img scr="https://user-images.githubusercontent.com/105357317/183245691-4f54757b-5088-4146-bb8f-11d3ed21afec.png" height=400 width=400>
-
+<img scr="https://user-images.githubusercontent.com/105357317/183245640-c993c4b9-1136-40aa-bf94-194c00b24d37.png" height=400 width=400>
 <img scr="https://user-images.githubusercontent.com/105357317/183245704-8402a49f-f94a-4346-aeb9-d72435bcb900.png" height=400 width=400>
 
