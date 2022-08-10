@@ -5,86 +5,87 @@ PARTS OF THE GOVERNER
 1.ARMS(A)*4
 
 
-l = 8cm
+     l = 8cm
 
-w = 0.3cm
+     w = 0.3cm
 
-h = 1.9cm
+     h = 1.9cm
 
 2.TOP PART(TP)*2
 
-l = 7.8cm
+     l = 7.8cm
 
-w = 0.3cm
+     w = 0.3cm
 
-h = 5cm
+     h = 5cm
 
 3.FLY WHEEL(FB)*2
 
-r = 1.95cm
+     r = 1.95cm
 
 4.SLEEVE
 
-l = 40cm
+     l = 40cm
 
-r = 0.75cm
+     r = 0.75cm
 
 Volume of arms
 
-l*b*h
+          =l*b*h
 
-8*0.3*1.9
+          =8*0.3*1.9
 
-4.56cm^3
+           =4.56cm^3
 
 Volume of top
 
-l*b*h
+        =l*b*h
 
-7.8*0.3*5
+        =7.8*0.3*5
 
-11.7cm^3
+        =11.7cm^3
 
 Volume of the fly wheel
-pi*r^2
 
-pi(1.95)^2
+          =pi*r^2
 
-11.94cm^3
+           =pi(1.95)^2
+
+            =11.94cm^3
 
 Volume of the rods
 
-pi*r^2
+            =pi*r^2
 
-pi(0.75)^2*40
+             =pi(0.75)^2*40
 
-70.68cm^3
+              =70.68cm^3
 
 MASS=DENSITY*VOLUME
 
 M1(ARMS) = density*volume
 
-4.56*1.18
+          =4.56*1.18
 
-35.796*10^-3kg
+           =35.796*10^-3kg
 
 M2(TOP ARMS)= density*volume
 
-11.7*7.85
+             =11.7*7.85
 
-91.845*10^-3
+              =91.845*10^-3
 
 M3(FLY WHEEL) = density*volume
 
-11.94*7.85g/cm^-3
+               =11.94*7.85g/cm^-3
 
-93.729*10^-3kg
+               =93.729*10^-3kg
 
 M4(SLEEVE) = density*volume
 
-70.68*7.85g/cm^-3
+            =70.68*7.85g/cm^-3
 
-554.838*10^-3kg
+             =554.838*10^-3kg
 
 TOTAL LOAD =  4* M1(ARMS) + 2* M2(TOP ARMS) + 2* M3(FLY WHEEL) + 1* M4(SLEEVE)
 
