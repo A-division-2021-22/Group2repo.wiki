@@ -37,10 +37,11 @@ ARMS FIXING
 MOTOR FIXING
 
 <img src ="https://user-images.githubusercontent.com/105357317/183596668-339df504-101c-4bb5-ab6a-5ae032fe65c9.png"  height=400 width=500>
+ 
+USING GRINDING FOR PROPER SHAPE
 
-USING GRINDING MACHINE
+<img src="https://user-images.githubusercontent.com/105360314/183833375-3b42b42a-f1e5-4864-87d0-690dc767846d.png"  height =400 width=500>
 
-<img src ="https://user-images.githubusercontent.com/105357317/183597974-0d8902fd-bd3b-4a15-a080-59471a9dd98d.png"  height=400 width=300>
 
 
 
