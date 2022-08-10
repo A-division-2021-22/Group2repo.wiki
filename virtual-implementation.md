@@ -40,7 +40,11 @@ MOTOR FIXING
  
 USING GRINDING FOR PROPER SHAPE
 
-<img src="https://user-images.githubusercontent.com/105360314/183833375-3b42b42a-f1e5-4864-87d0-690dc767846d.png"  height =400 width=500>
+<img src="https://user-images.githubusercontent.com/105360314/183833375-3b42b42a-f1e5-4864-87d0-690dc767846d.png"  height =400 width=300>
+
+FIXING THE ROD
+
+<img src="https://user-images.githubusercontent.com/105360314/183833842-904d8468-358d-44e1-9d6f-37cb92c225fa.png"  height=400 width=500>
 
 
 
