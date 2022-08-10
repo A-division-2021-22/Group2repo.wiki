@@ -109,7 +109,41 @@ TORQUE = FORCE * RADIUS *COEFFICIENT OF FRICTION
 
        => 0.5 = 1000rpm
 
-          0.3 = 1000 rpm
+          0.3 = 1000 rpm# power calculation
+
+# 5V
+
+aurdino*1
+
+=200mA*1
+
+LED*1
+
+=20mA
+
+200+20
+
+=220mA
+
+factor of safety=1.5
+
+               =220mA*1.5
+
+               =330mA at 5v
+
+               =1A @ 5V
+# 12V
+DC motor=60rpm*1
+
+        300mA*1=300mA
+
+        300*1.5=450mA
+
+       =450mA at 12v
+
+       =1A  at 12 v
+
+
 
 
 
