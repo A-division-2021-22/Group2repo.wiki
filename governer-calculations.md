@@ -1,11 +1,17 @@
-Arms 
+CALCULATION OF GOVERNER
+
+PARTS OF THE GOVERNER
+
+1.ARMS(A)*4
+
+
 l = 8cm
 
 w = 0.3cm
 
 h = 1.9cm
 
- Top
+2.TOP PART(TP)*2
 
 l = 7.8cm
 
@@ -13,19 +19,17 @@ w = 0.3cm
 
 h = 5cm
 
-Fly wheel
+3.FLY WHEEL(FB)*2
 
 r = 1.95cm
 
-Rods
+4.SLEEVE
 
 l = 40cm
 
-d=1.5cm
-
 r = 0.75cm
 
-volume of arms
+Volume of arms
 
 l*b*h
 
@@ -40,6 +44,7 @@ l*b*h
 7.8*0.3*5
 
 11.7cm^3
+
 Volume of the fly wheel
 pi*r^2
 
@@ -55,51 +60,55 @@ pi(0.75)^2*40
 
 70.68cm^3
 
-M1 = density*volume
+MASS=DENSITY*VOLUME
+
+M1(ARMS) = density*volume
 
 4.56*1.18
 
 35.796*10^-3kg
 
-M2 = density*volume
+M2(TOP ARMS)= density*volume
 
 11.7*7.85
 
-91.845*10^3
+91.845*10^-3
 
-M3 = density*volume
+M3(FLY WHEEL) = density*volume
 
 11.94*7.85g/cm^-3
 
 93.729*10^-3kg
 
-M4 = density*volume
+M4(SLEEVE) = density*volume
 
-70.68*7.85g/cm^3
+70.68*7.85g/cm^-3
 
 554.838*10^-3kg
 
-Total load =  4* M1 + 2* M2 + 2* M3 + 1* M3
+TOTAL LOAD =  4* M1(ARMS) + 2* M2(TOP ARMS) + 2* M3(FLY WHEEL) + 1* M4(SLEEVE)
 
-4*35.796*10^-3 + 2*91.845*10^-3 + 2*93.729*10^-3 + 554.838*10^-3
+            =  4*35.796*10^-3 + 2*91.845*10^-3 + 2*93.729*10^-3 + 554.838*10^-3
 
-0.143184 + 0.18369 + 0.18745 + 0.55483
+            =   0.143184 + 0.18369 + 0.18745 + 0.55483
 
-1.06915kg
+            = 1.06915kg
  
-F = L*M
+FORCE = TOTAL LOAD*MASS
 
- = 1.06915*0.4
+      = 1.06915*0.4
  
- = 0.42766kg/cm^2
+      = 0.42766kg/cm^2
 
-Torque = F * r
+TORQUE = FORCE * RADIUS *COEFFICIENT OF FRICTION
+
        =  0.42766*0.6
-       = 0.38
- 
-for 0.5 = 1000rpm
 
-    0.3 = 1000 rpm
+       = 0.38 Kg\cm^2 from the standard chart we have consider 0.5
+
+       => 0.5 = 1000rpm
+
+          0.3 = 1000 rpm
 
 
 
