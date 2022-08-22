@@ -1,9 +1,12 @@
-<img src="https://user-images.githubusercontent.com/105360314/182569288-af2b8dbd-3f41-4f5e-a7a3-b89f13a1ff8e.png" height=300 width=300>
+1.<img src="https://user-images.githubusercontent.com/105357317/185908369-649afc55-507f-4e4a-aec2-1092a806e555.png" height=300 width=300>
 
 
-<img src="https://user-images.githubusercontent.com/105360314/182569530-22f94d99-04bb-473d-b030-35b20c083b25.png" height=300 width=300>
+2.<img src="https://user-images.githubusercontent.com/105357317/185908503-25362259-0e0e-4d46-8137-b822beccc3e5.png" height=300 width=300>
 
 
-<img src="https://user-images.githubusercontent.com/105360314/182569673-0938c9cf-a54e-44c3-9812-d5512c568b4d.png" height=300 width=200>
+3.<img src="https://user-images.githubusercontent.com/105357317/185908655-4db7c133-18df-40e7-bb7b-97446e34550b.png" height=300 width=400>
+
+
+4.<img src="https://user-images.githubusercontent.com/105357317/185908909-b90027d3-7c6b-4bfa-8167-8745ba51f5bf.png" height=300 width=400>
 
 
